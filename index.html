@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Lost and Found System</title>
+</head>
+<body>
+    <h1>Lost and Found System</h1>
+    <form id="submission-form">
+        <label for="item-name">Item Name:</label>
+        <input type="text" id="item-name" name="item-name" required>
+        <br>
+        <label for="item-description">Description:</label>
+        <textarea id="item-description" name="item-description" required></textarea>
+        <br>
+        <label for="item-image">Upload Image:</label>
+        <input type="file" id="item-image" name="item-image" accept="image/*">
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+    <h2>Search Lost Items</h2>
+    <input type="text" id="search-query" placeholder="Search for items..."><br>
+    <button id="search-button">Search</button>
+
+    <script>
+        // JavaScript for handling form submission and search functionality
+        document.getElementById('submission-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Handle form submission logic
+        });
+
+        document.getElementById('search-button').addEventListener('click', function() {
+            const query = document.getElementById('search-query').value;
+            // Handle search logic
+        });
+    </script>
+</body>
+</html>
